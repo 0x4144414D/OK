@@ -1,7 +1,7 @@
 /**
  * @file generate_zl.cpp
  * @brief Wysokowydajny generator spojnych grafow calkowitych w C++20 (OpenMP).
- * @details Program implementuje algorytm zachlanny ulosowiony (ZL / Randomized Restart Hill Climbing)
+ * @details Program implementuje algorytm zachlanny ulosowiony (ZL)
  *          zoptymalizowany pod katem poszukiwania spojnych grafow calkowitych (integral graphs),
  *          czyli struktur grafowych, ktorych widmo macierzy sasiedztwa sklada sie wylacznie
  *          z liczb calkowitych.
@@ -21,8 +21,6 @@
  * ./generate_zl -n 18 -k 63 --mode=regular | ./sito5 640000 | tee -a wynik63_zl.txt
  * @endcode
  *
- * @author Politechnika Poznanska - Optymalizacja Kombinatoryczna
- * @date 2026-11-09
  */
 
 #include <iostream>
