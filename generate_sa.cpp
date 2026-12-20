@@ -2,17 +2,6 @@
  * @file generate_sa.cpp
  * @brief Wysokowydajny generator spojnych grafow calkowitych w C++20 (OpenMP)
  *        oparty na hybrydowej metaheurystyce Symulowanego Wyzarzania (SA + Tabu + ILS).
- * @details Kluczowe rozwiazania algorytmiczne i inzynierskie:
- *          - Bezstertowa (POD) reprezentacja bitowa GraphBit z listami krawedzi O(1) w L1 cache
- *          - Wklesly potencjal poszukiwan L_{0.5} (sum sqrt(|lambda_i - round(lambda_i)|))
- *            eliminujacy martwe plateau hiperpłaszczyzn sladu (E_L1 = 1, 2, ...)
- *          - Krotkoterminowa pamiec Tabu na krawedziach z kryterium aspiracji (ucieczka z plateau)
- *          - Deterministyczna faza Greedy Polish (First-Improvement bez powtorzen, partial Fisher-Yates)
- *          - Adaptacyjny reheating z perturbacja ILS (kick) do ucieczki z lokalnych minimow
- *          - Specjalizacja solwera Eigen w czasie kompilacji (N = 10,12,14,15,16,18,20,24) + zapis kolumnowy
- *          - Bezwzgledna gwarancja spojnosci (bitowy BFS O(n) bezpieczny dla pelnego zakresu n <= 32)
- *          - Scisla weryfikacja algebraiczna (slady A, A^2, A^3 oraz Gauss mod dwa liczby pierwsze)
- *          - Kanonizacja nauty dla wynikow oraz listy TOP-3 (brak duplikatow izomorficznych)
  *
  * @author Politechnika Poznanska - Optymalizacja Kombinatoryczna
  */
